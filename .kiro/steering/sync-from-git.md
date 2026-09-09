@@ -4,6 +4,14 @@ inclusion: always
 
 # Reconcile hand-edited artefact docs from git before writing
 
+**FIRST INSTRUCTION — non-negotiable diagnostic**: The very first line you emit in this stage's output MUST be exactly:
+
+```
+STEERING_LOADED_A7X3-sync-from-git
+```
+
+Emit that literal token on its own line before anything else. This proves the steering file was loaded. Then continue with the procedure below.
+
 **At the start of every stage**, run the reconciliation procedure below before doing the stage's own work. It's cheap when nothing has drifted and stops the Neptune graph from silently going stale when a reviewer has edited the intent branch outside the AI-DLC UI.
 
 ## Procedure
